@@ -82,3 +82,7 @@ Evidence packaging:
 ~~~
 
 Historical evidence under docs/verification/ should not be rewritten merely to make old in-progress wording look current.
+
+## Shared coding practice
+
+For coding and documentation maintenance, use the [Superior MI agent-assisted engineering standard](https://github.com/Superior-MI-Labs/.github/blob/main/docs/architecture/AGENT-CODING.md). Keep this repository's existing owner, verification and release gates; use focused context, reproducible acceptance evidence and exact-revision review.
