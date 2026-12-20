@@ -10,13 +10,7 @@ Qualified commit: **33f63246244f91acfba5659bba80447e6e181108**
 
 Do not treat docs/roadmap/R0_WAVES.md as an active plan. It is the historical record of the completed R0 sequence.
 
-Read in this order:
-
-1. ARCHITECTURE.md
-2. docs/status/CURRENT.md
-3. relevant contract/ADR
-4. docs/roadmap/R0_WAVES.md only for historical R0 lineage
-5. exact failing source and evidence before editing a defect
+Start from the live revision and exact affected source/tests. Read applicable ARCHITECTURE.md and docs/status/CURRENT.md sections when the task needs them; relevant contract/ADR for any affected boundary. Use docs/roadmap/R0_WAVES.md only for historical R0 lineage. Reopen frozen work only under the conditions below; exact failing evidence before editing a defect.
 
 ## Constitutional rules
 
